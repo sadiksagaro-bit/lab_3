@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UTHM - Home</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background-image:url('website-html-code-browser-view-printed-white-paper-closeup-view.jpg');background-repeat:no-repeat;background-size:cover;background-position:center;background-attachment:fixed;}
+.container{display:flex;flex-direction:column;min-height:100vh;padding:10px;gap:10px;}
+.logo{display:flex;justify-content:center;align-items:center;min-height:100px;}
+.navigation{display:flex;justify-content:center;gap:12px;padding:12px;border-radius:12px;background:rgba(255,255,255,0.7);}
+.navigation a{text-decoration:none;font-weight:bold;color:darkblue;padding:10px 14px;border-radius:8px;}
+.navigation a:hover{background:darkblue;color:white;}
+.content{display:flex;gap:12px;}
+.side_bar{flex-basis:20%;background:darkblue;color:aliceblue;padding:16px;border-radius:12px;}
+.side_bar ul{padding-left:18px;}
+.side_bar li{margin-bottom:8px;}
+.body_area{flex-basis:75%;background:darkblue;color:aliceblue;padding:16px;border-radius:12px;}
+.body_area h2{margin-bottom:12px;}
+.body_area p{margin-bottom:10px;line-height:1.6;}
+.footer{background:darkblue;color:aliceblue;text-align:center;padding:15px;border-radius:12px;}
+@media (max-width:768px){.content{flex-direction:column;}}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="logo">
+    <img src="4e732ced3463d06de0ca9a15b6153677.png" alt="UTHM Logo" width="300">
+  </div>
+
+  <div class="navigation">
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Biodata</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="campus-life.html">Campus Life</a>
+  </div>
+
+  <div class="content">
+    <div class="side_bar">
+      <h3>Pages</h3>
+      <ul>
+        <li>Biodata</li>
+        <li>Hobbies</li>
+        <li>Campus Life</li>
+      </ul>
+    </div>
+
+    <div class="body_area">
+      <h2>Welcome to My Website</h2>
+      <p>
+        I created this website as part of my Lab 3 (CSS4) assignment.
+      </p>
+      <p>
+        This website introduces me and shares some basic information about my background, interests, and campus experience at UTHM.
+      </p>
+      <p>
+        The website consists of three main pages:
+      </p>
+      <ul>
+        <li><b>Biodata</b> – information about myself and my studies</li>
+        <li><b>Hobbies</b> – activities and interests that I enjoy</li>
+        <li><b>Campus Life</b> – my experience and activities at UTHM</li>
+      </ul>
+      <p>
+        Please use the navigation menu above to explore each page.
+      </p>
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; Sadik Mohamud Ibrahim 2025
+  </div>
+
+</div>
+</body>
+</html>
